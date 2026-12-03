@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>De rerum natura — a parallel reading environment</title>
+  <link rel='stylesheet' href='styles.css'>
+</head>
+<body>
+  <header class='app-header'>
+    <div class='app-title'>
+      <h1>De rerum natura</h1>
+      <p class='app-subtitle'>Titus Lucretius Carus &middot; parallel reading environment</p>
+    </div>
+    <button id='add-text-button' class='button button-primary' type='button'>ADD TEXT</button>
+  </header>
+  <main id='reading-area' class='reading-area'>
+    <p id='empty-state' class='empty-state'>
+      No texts loaded. Use <strong>ADD TEXT</strong> to place an edition on the desk.
+    </p>
+  </main>
+  <div id='selector-overlay' class='overlay' hidden>
+    <div class='selector' role='dialog' aria-modal='true' aria-labelledby='selector-title'>
+      <h2 id='selector-title'>TEXTS</h2>
+      <div class='selector-row'>
+        <label for='select-language'>Language
+          <select id='select-language'></select>
+        </label>
+        <label for='select-author'>Author / translator
+          <select id='select-author'></select>
+        </label>
+        <label for='select-book'>Book
+          <select id='select-book'></select>
+        </label>
+      </div>
+      <p id='selector-error' class='selector-error' hidden></p>
+      <div class='selector-actions'>
+        <button id='selector-load' class='button button-primary' type='button'>LOAD</button>
+        <button id='selector-cancel' class='button' type='button'>CANCEL</button>
+      </div>
+    </div>
+  </div>
+  <div id='print-root'></div>
+  <script src='program.js'></script>
+</body>
+</html>
