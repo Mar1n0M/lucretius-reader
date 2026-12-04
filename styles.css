@@ -425,6 +425,43 @@ mark.search-hit.is-current .latin-word {
     padding-top: 12px;
     border-top: 1px solid var(--grey-light);
 }
+footer {
+    flex: 0 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 5px 17px;
+    padding: 9px 18px;
+    color: var(--cream-dark);
+    background: var(--maroon-dark);
+    border-top: 2px solid var(--gold);
+    font-family: var(--sans);
+    font-size: 10px;
+    line-height: 1.4;
+}
+footer p {
+    margin: 0;
+    white-space: nowrap;
+}
+footer p:first-child {
+    color: var(--gold-light);
+    font-family: var(--serif);
+    font-size: 11px;
+}
+footer a {
+    color: var(--cream);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--gold-light);
+}
+footer a:hover {
+    color: var(--gold-light);
+    border-bottom-style: solid;
+}
+footer p:last-child a {
+    color: var(--gold-light);
+    border-bottom: 0;
+}
 button:focus-visible,
 select:focus-visible,
 input:focus-visible {
@@ -453,6 +490,15 @@ input:focus-visible {
     .selector {
         padding: 16px;
     }
+    footer {
+        gap: 5px 12px;
+        padding: 8px 10px;
+        font-size: 9px;
+    }
+    footer p:first-child {
+        width: 100%;
+        text-align: center;
+    }
 }
 #print-root {
     display: none;
@@ -473,6 +519,9 @@ input:focus-visible {
         padding: 0;
         color: #000;
         background: #fff;
+    }
+    footer {
+        display: none !important;
     }
     .print-meta h1 {
         margin: 0 0 4pt;
