@@ -1,8 +1,3 @@
-/* =========================================================
-   Simple style sheet: Wikipedia + 2005 library catalogue
-   + a touch of Loeb. No gradients, no shadows, no gold.
-   ========================================================= */
-
 :root {
     --border: #a2a9b1;
     --border-light: #c8ccd1;
@@ -13,19 +8,16 @@
     --muted: #54595d;
     --link: #0645ad;
     --link-visited: #0b0080;
-    --red: #7a2e2e;          /* Loeb spine red, used once or twice */
+    --red: #7a2e2e;
     --serif: "Times New Roman", Times, Georgia, serif;
     --sans: Arial, Helvetica, sans-serif;
 }
-
 * {
     box-sizing: border-box;
 }
-
 html {
     height: 100%;
 }
-
 body {
     margin: 0;
     height: 100%;
@@ -37,9 +29,6 @@ body {
     font-family: var(--sans);
     font-size: 13px;
 }
-
-/* ---------- header ---------- */
-
 .app-header {
     flex: 0 0 auto;
     display: flex;
@@ -50,7 +39,6 @@ body {
     border-top: 3px solid var(--red);
     border-bottom: 1px solid var(--border);
 }
-
 .app-title h1 {
     margin: 0;
     color: var(--text);
@@ -59,13 +47,9 @@ body {
     font-weight: normal;
     line-height: 1.2;
 }
-
 .app-subtitle {
     display: none;
 }
-
-/* ---------- buttons ---------- */
-
 .button {
     appearance: none;
     padding: 3px 10px;
@@ -78,44 +62,34 @@ body {
     font-weight: bold;
     cursor: pointer;
 }
-
 .button:hover:not(:disabled) {
     background: #e8e6dd;
     border-color: #72777d;
 }
-
 .button:active:not(:disabled) {
     background: #dcdad0;
 }
-
 .button:disabled {
     color: #999;
     cursor: default;
 }
-
 .button-primary {
     color: #fff;
     background: #3366cc;
     border-color: #2a4b8d;
 }
-
 .button-primary:hover:not(:disabled) {
     background: #2a4b8d;
     border-color: #1f3a6d;
 }
-
 .app-header .button-primary {
     color: #fff;
     background: #3366cc;
     border-color: #2a4b8d;
 }
-
 .app-header .button-primary:hover:not(:disabled) {
     background: #2a4b8d;
 }
-
-/* ---------- reading area ---------- */
-
 .reading-area {
     flex: 1 1 auto;
     display: flex;
@@ -125,7 +99,6 @@ body {
     padding: 6px;
     background: var(--bg);
 }
-
 .empty-state {
     margin: auto;
     padding: 10px 16px;
@@ -137,14 +110,10 @@ body {
     line-height: 1.5;
     text-align: center;
 }
-
 .empty-state strong {
     color: var(--text);
     font-size: 12px;
 }
-
-/* ---------- reader columns ---------- */
-
 .reader {
     flex: 1 1 0;
     display: flex;
@@ -155,18 +124,15 @@ body {
     background: var(--paper);
     border: 1px solid var(--border);
 }
-
 .reader + .reader {
     border-left: 0;
 }
-
 .divider {
     position: relative;
     flex: 0 0 6px;
     cursor: col-resize;
     background: var(--bg);
 }
-
 .divider::before {
     content: "";
     position: absolute;
@@ -177,32 +143,25 @@ body {
     transform: translateX(-50%);
     background: var(--border-light);
 }
-
 .divider:hover::before,
 body.is-resizing .divider::before {
     background: var(--red);
 }
-
 body.is-resizing {
     cursor: col-resize;
     user-select: none;
 }
-
-/* ---------- reader header ---------- */
-
 .reader-header {
     flex: 0 0 auto;
     padding: 7px 10px;
     background: var(--panel);
     border-bottom: 1px solid var(--border);
 }
-
 .reader-meta {
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
 }
-
 .reader-author {
     width: 100%;
     margin-bottom: 2px;
@@ -212,19 +171,16 @@ body.is-resizing {
     font-weight: normal;
     line-height: 1.25;
 }
-
 .reader-lang,
 .reader-book {
     color: var(--muted);
     font-family: var(--sans);
     font-size: 11px;
 }
-
 .reader-lang::after {
     content: " · ";
     margin: 0 3px;
 }
-
 .reader-tools {
     display: flex;
     align-items: center;
@@ -232,7 +188,6 @@ body.is-resizing {
     gap: 4px;
     margin-top: 6px;
 }
-
 .search-input {
     flex: 1 1 90px;
     min-width: 60px;
@@ -244,12 +199,10 @@ body.is-resizing {
     font-family: var(--sans);
     font-size: 12px;
 }
-
 .search-input:focus {
     outline: 1px solid #3366cc;
     outline-offset: -1px;
 }
-
 .search-count {
     min-width: 34px;
     color: var(--muted);
@@ -257,7 +210,6 @@ body.is-resizing {
     text-align: center;
     font-variant-numeric: tabular-nums;
 }
-
 .tool-button {
     padding: 2px 7px;
     color: var(--text);
@@ -268,18 +220,13 @@ body.is-resizing {
     font-size: 11px;
     cursor: pointer;
 }
-
 .tool-button:hover {
     background: #e8e6dd;
     border-color: #72777d;
 }
-
-/* ---------- dropdown menu ---------- */
-
 .menu {
     position: relative;
 }
-
 .menu-list {
     position: absolute;
     top: calc(100% + 1px);
@@ -292,11 +239,9 @@ body.is-resizing {
     background: var(--paper);
     border: 1px solid var(--border);
 }
-
 .menu-list[hidden] {
     display: none;
 }
-
 .menu-list button {
     display: block;
     width: 100%;
@@ -310,14 +255,10 @@ body.is-resizing {
     text-align: left;
     cursor: pointer;
 }
-
 .menu-list button:hover {
     color: #fff;
     background: #3366cc;
 }
-
-/* ---------- text ---------- */
-
 .reader-content {
     flex: 1 1 auto;
     min-height: 0;
@@ -335,24 +276,19 @@ body.is-resizing {
     scrollbar-width: thin;
     scrollbar-color: #c8ccd1 var(--panel);
 }
-
 .reader-content::-webkit-scrollbar {
     width: 10px;
 }
-
 .reader-content::-webkit-scrollbar-track {
     background: var(--panel);
 }
-
 .reader-content::-webkit-scrollbar-thumb {
     background: #c8ccd1;
     border: 2px solid var(--panel);
 }
-
 .reader-content::-webkit-scrollbar-thumb:hover {
     background: #a2a9b1;
 }
-
 .latin-word {
     color: inherit;
     text-decoration: none;
