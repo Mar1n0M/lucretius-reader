@@ -294,30 +294,23 @@ body.is-resizing {
     text-decoration: none;
     border-bottom: 1px dotted var(--border);
 }
-
 .latin-word:hover {
     color: var(--link);
     border-bottom: 1px solid var(--link);
 }
-
 mark.search-hit {
     padding: 0;
     color: inherit;
     background: #fdf3a8;
 }
-
 mark.search-hit.is-current {
     color: #fff;
     background: #3366cc;
 }
-
 mark.search-hit.is-current .latin-word {
     color: #fff;
     border-bottom-color: #fff;
 }
-
-/* ---------- dialog ---------- */
-
 .overlay {
     position: fixed;
     inset: 0;
@@ -328,18 +321,15 @@ mark.search-hit.is-current .latin-word {
     padding: 20px;
     background: rgba(0, 0, 0, 0.5);
 }
-
 .overlay[hidden] {
     display: none;
 }
-
 .selector {
     width: min(520px, 100%);
     padding: 14px 16px;
     background: var(--paper);
     border: 1px solid #72777d;
 }
-
 .selector h2 {
     margin: 0 0 12px;
     padding-bottom: 6px;
@@ -349,13 +339,11 @@ mark.search-hit.is-current .latin-word {
     font-size: 18px;
     font-weight: normal;
 }
-
 .selector-row {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
 }
-
 .selector-row label {
     flex: 1 1 150px;
     display: flex;
@@ -365,7 +353,6 @@ mark.search-hit.is-current .latin-word {
     font-family: var(--sans);
     font-size: 12px;
 }
-
 .selector select {
     width: 100%;
     padding: 2px 4px;
@@ -376,12 +363,10 @@ mark.search-hit.is-current .latin-word {
     font-family: var(--sans);
     font-size: 12px;
 }
-
 .selector select:focus {
     outline: 1px solid #3366cc;
     outline-offset: -1px;
 }
-
 .selector-error {
     margin: 10px 0 0;
     padding: 6px 8px;
@@ -391,11 +376,9 @@ mark.search-hit.is-current .latin-word {
     font-size: 12px;
     line-height: 1.4;
 }
-
 .selector-error[hidden] {
     display: none;
 }
-
 .selector-actions {
     display: flex;
     gap: 6px;
@@ -403,9 +386,6 @@ mark.search-hit.is-current .latin-word {
     padding-top: 10px;
     border-top: 1px solid var(--border-light);
 }
-
-/* ---------- footer ---------- */
-
 footer {
     flex: 0 0 auto;
     display: flex;
@@ -421,33 +401,25 @@ footer {
     font-size: 11px;
     line-height: 1.5;
 }
-
 footer p {
     margin: 0;
     white-space: nowrap;
 }
-
 footer p:first-child {
     color: var(--text);
     font-family: var(--serif);
     font-size: 12px;
 }
-
 footer a {
     color: var(--link);
     text-decoration: underline;
 }
-
 footer a:visited {
     color: var(--link-visited);
 }
-
 footer a:hover {
     color: #d33;
 }
-
-/* ---------- focus ---------- */
-
 button:focus-visible,
 select:focus-visible,
 input:focus-visible,
@@ -455,9 +427,6 @@ a:focus-visible {
     outline: 1px dotted #3366cc;
     outline-offset: 2px;
 }
-
-/* ---------- small screens ---------- */
-
 @media (max-width: 720px) {
     .app-header {
         padding: 7px 10px;
@@ -488,13 +457,9 @@ a:focus-visible {
         text-align: center;
     }
 }
-
-/* ---------- print ---------- */
-
 #print-root {
     display: none;
 }
-
 @media print {
     html,
     body {
